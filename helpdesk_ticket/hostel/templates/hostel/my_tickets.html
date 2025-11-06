@@ -1,0 +1,63 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Tickets | Hostel Helpdesk</title>
+  <link rel="stylesheet" href="{% static 'css/my_tickets.css' %}" />
+  <script src="{% static 'js/my_tickets.js' %}" defer></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🏛️ Hostel Helpdesk</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#">🏠 Home</a></li>
+        <li><a href="#">📊 Dashboard</a></li>
+        <li><a href="#">💬 Feedback</a></li>
+        <li><a href="#">👤 Profile</a></li>
+        <li><a href="#">🚪 Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Back Button -->
+  <div class="back-btn-container">
+    <a href="{% url 'student_dashboard' %}" class="back-btn">⬅ Back to Dashboard</a>
+  </div>
+
+  <!-- Content -->
+  <main class="content">
+    <h1>My Tickets</h1>
+    <p>Track all your submitted tickets and status updates</p>
+
+    <div class="tickets-container">
+      <div class="ticket">
+        <div>
+          <h3>Ticket #101 - Room Light Not Working</h3>
+          <p>Status: <span class="status pending">Pending</span></p>
+        </div>
+        <button class="delete-btn">🗑️ Delete</button>
+      </div>
+
+      <div class="ticket">
+        <div>
+          <h3>Ticket #102 - Water Leakage</h3>
+          <p>Status: <span class="status inprogress">In Progress</span></p>
+        </div>
+        <button class="delete-btn">🗑️ Delete</button>
+      </div>
+
+      <div class="ticket">
+        <div>
+          <h3>Ticket #103 - Wi-Fi Connection Issue</h3>
+          <p>Status: <span class="status resolved">Resolved</span></p>
+        </div>
+        <button class="delete-btn">🗑️ Delete</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
